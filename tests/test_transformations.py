@@ -1,5 +1,5 @@
 from pyspark.sql import functions as F
-from notebooks.2_silver_transformation.py import (
+from notebooks.silver_transformation.py import (
     clean_orders,
     clean_customers,
     clean_products,
